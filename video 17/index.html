@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element selector */
+        /* .div{
+            background-color: red;
+        } */
+        /* class selector */
+        .red{
+            background-color: red;
+        }
+        /* id selector */
+        #green {
+            background-color: green;
+        }
+        /* child selector */
+        div > p{
+            color: blue;
+            background-color: rgb(255, 2, 2);
+        }
+        /* Decendant Selector */
+        /* div p{
+            color: blue;
+            background-color: rgb(27, 196, 208);
+        } */
+
+        /* universal selector */
+        *{
+            margin:0;
+            Padding:0;
+        }
+
+        /* pseudo selector */
+        a:visited{
+            color: yellow;
+        }
+        
+        a:link {
+            color: green;
+        }
+        a:active {
+            background-color: red;
+        }
+        a:hover{
+            background-color: yellow;
+        }
+        
+        p:first-child{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+
+    </main>
+    <div class="red">
+        I am a div
+        <article>
+            <p>I am a div paragraph</p>
+        </article>
+    </div>
+
+    <div id="green">
+        I am another div
+    </div>
+    <a href="https://www.Google.com">Go to Google</a>
+    <a href="https://www.facebook2.com">Go to facebook</a>
+</body>
+</html>
